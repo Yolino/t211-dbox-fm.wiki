@@ -6,7 +6,7 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 --- | ------------- | ---------- | -------------- 
  Carmo Silveirinha Tiago  |  Yolino  | [Lien US] | [Lien US] 
  Colson Nathan  | [pseudo] | [Lien US] | [Lien US] 
- Hertmans Mathéo  | [pseudo] | [Lien US] | [Lien US] 
+ Hertmans Mathéo  | Matheo-hrts | [Lien US] | [Lien US] 
  Stas Justin  | [pseudo] | [Lien US] | [Lien US] 
  Vandermeulen Arnaud  | [pseudo] | [Lien US] | [Lien US] 
 
