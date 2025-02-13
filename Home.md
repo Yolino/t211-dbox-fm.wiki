@@ -1,13 +1,14 @@
-# Dev Web - Groupe [XX] - Projet [nom_projet]
+# Dev Web - Groupe [09] - Projet [DBOX-FM]
 
 ## Membres du groupe
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-[nom étud 1] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
+[Carmo Silveirinha Tiago] | [Yolino] | [Lien US] | [Lien US] 
+[Colson Nathan] | [pseudo] | [Lien US] | [Lien US] 
+[Hertmans Mathéo] | [pseudo] | [Lien US] | [Lien US] 
+[Stas Justin] | [pseudo] | [Lien US] | [Lien US] 
+[Vandermeulen Arnaud] | [pseudo] | [Lien US] | [Lien US] 
 
 
 ## Description du projet
