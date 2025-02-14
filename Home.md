@@ -17,9 +17,10 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
-* ... 
+* Backend : Django
+* Frontend : React + Next.JS
+* API : GraphQL
+* Database : PostgreSQL
 
 ## Site du projet
 
