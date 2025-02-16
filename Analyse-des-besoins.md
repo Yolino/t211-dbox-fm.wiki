@@ -38,6 +38,8 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 # 2. Description du Projet
 
+Une plateforme sociale disponible pour tous sur laquelle les utilisateurs peuvent partager des fichiers audio  par tous, avec la possibilité de soumettre des musiques à passer sur une bande radio.
+
 ## 2.1 Contexte
 
 ## 2.2. Description du besoin 
