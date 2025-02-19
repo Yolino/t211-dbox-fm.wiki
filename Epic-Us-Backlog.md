@@ -11,11 +11,11 @@
 
 _[La descriptions des différents types d'utilisateurs de l'application, par exemple :
 ]_
-* Administrateur : [Explication du métier]
+* Visiteur : Ce rôle permet de consulter l'application web.
 
-* Client connecté : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Utilisateurs connectés : Ce rôle permet de pouvoir rajouter des publications sur l'application web à partir d'un compte propre à l'utilisateur.
 
-* Secrétaire: [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Modérateur : Ce rôle consiste à pouvoir gérer la modération de l'application web. Le modérateur possède les mêmes accès que les autres utilisateurs mais avec la capacité de gérer les publications des ceux-ci.
 
 # 2. EPICs
 
