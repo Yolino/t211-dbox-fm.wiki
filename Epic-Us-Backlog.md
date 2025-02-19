@@ -13,7 +13,7 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 ]_
 * Visiteur : Ce rôle permet de consulter l'application web.
 
-* Utilisateurs connectés : Ce rôle permet de pouvoir rajouter des publications sur l'application web à partir d'un compte propre à l'utilisateur.
+* Utilisateurs connectés : Ce rôle permet de pouvoir rajouter des publications sur l'application web à partir d'un compte propre à l'utilisateur. Il peut évidement consulter comme le visiteur l'application web.
 
 * Modérateur : Ce rôle consiste à pouvoir gérer la modération de l'application web. Le modérateur possède les mêmes accès que les autres utilisateurs mais avec la capacité de gérer les publications des ceux-ci.
 
