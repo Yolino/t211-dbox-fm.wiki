@@ -24,6 +24,12 @@ React
 
 ## 3.1 Justification du choix 
 
+Nous avons choisi **React** pour le frontend en raison de sa **flexibilité**, de sa **performance optimisée** grâce au DOM virtuel, et de son **écosystème riche**. React permet de créer des interfaces modulaires avec des composants réutilisables, ce qui est idéal pour une application dynamique comme la nôtre. De plus, React s'intègre parfaitement avec notre backend en Django et GraphQL, permettant une communication fluide via des requêtes API modernes. La communauté massive et la documentation exhaustive de React facilitent également le développement et la résolution de problèmes.
+
+Comparé à **Angular**, React est plus léger et plus adapté à des projets de taille moyenne, évitant la complexité inutile d'un framework complet. **Vue.js** est une alternative simple, mais React offre un écosystème plus mature et une communauté plus large. 
+Enfin, bien que **Svelte** soit performant, il est moins établi que React, ce qui rend ce dernier plus fiable pour un projet à long terme. React reste donc le meilleur choix pour notre plateforme de partage de musique.
+
+Cependant, React présente quelques **inconvénients**. Sa courbe d'apprentissage initiale peut être intimidante, notamment à cause de concepts comme le JSX, les hooks et la gestion d'état, qui nécessitent un temps d'adaptation. De plus, React étant une bibliothèque et non un framework complet, il faut souvent recourir à des bibliothèques tierces pour des fonctionnalités avancées (comme le routage avec React Router ou la gestion d'état global avec Redux ou Context API). Cela peut ajouter de la complexité à la configuration initiale du projet. Enfin, bien que React soit performant, une mauvaise gestion des composants ou des rendus inutiles peut entraîner des problèmes de performance dans des applications très complexes.
 
 # 4. API
 GraphQL + REST
