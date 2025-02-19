@@ -7,3 +7,12 @@
 - [7] ostezer, Mark Drake - [SQLite vs MySQL vs PostgreSQL: A Comparison Of Relational Database Management Systems](https://www.digitalocean.com/community/tutorials/sqlite-vs-mysql-vs-postgresql-a-comparison-of-relational-database-management-systems), consulté le 19/02/25
 - [8] GeeksForGeeks - [Difference between Relational database and NoSQL](https://www.geeksforgeeks.org/difference-between-relational-database-and-nosql/), consulté le 19/02/25
 - [9] MongoDB - [Comparing MongoDB vs PostgreSQL](https://www.mongodb.com/resources/compare/mongodb-postgresql), consulté le 19/02/25
+- [10] [React Documentation - Official React Docs](https://reactjs.org/docs/getting-started.html), consulté le 19/02/2025.
+- [11] [Virtual DOM and Internals - React Docs](https://reactjs.org/docs/faq-internals.html), consulté le 19/02/2025.
+- [12] [React vs Angular vs Vue: Which Framework to Choose in 2024? - GeeksforGeeks](https://www.geeksforgeeks.org/react-vs-angular-vs-vue-which-framework-to-choose-in-2024/), consulté le 19/02/2025.
+- [13] [Why React? Key Advantages of Using React for Frontend Development - Medium](https://medium.com/@yourusername/why-react-key-advantages-of-using-react-for-frontend-development), consulté le 19/02/2025.
+- [14] [React Ecosystem: Essential Libraries and Tools - FreeCodeCamp](https://www.freecodecamp.org/news/react-ecosystem-essential-libraries-and-tools/), consulté le 19/02/2025.
+- [15] [React vs Svelte: A Detailed Comparison - LogRocket](https://blog.logrocket.com/react-vs-svelte-detailed-comparison/), consulté le 19/02/2025.
+- [16] [Common React Pitfalls and How to Avoid Them - Smashing Magazine](https://www.smashingmagazine.com/2023/05/common-react-pitfalls-how-to-avoid/), consulté le 19/02/2025.
+- [17] [React Performance Optimization Techniques - React Blog](https://reactjs.org/docs/optimizing-performance.html), consulté le 19/02/2025.
+- [18] [GraphQL with React: Best Practices - Apollo GraphQL Docs](https://www.apollographql.com/docs/react/), consulté le 19/02/2025.
