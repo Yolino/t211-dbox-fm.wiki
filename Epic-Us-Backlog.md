@@ -21,19 +21,19 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 
 Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)
 
--Gestion des utilisateurs:
+* Gestion des utilisateurs:
 
 Cette épic couvre toutes les fonctionnalités liées à l’inscription, l’authentification et la gestion des profils des utilisateurs. 
 
--Gestion des songs:
+* Gestion des songs:
 
 Cette épic concerne la gestion des fichiers audio uploadés par les utilisateurs connectés. L’objectif est de permettre aux utilisateurs de partager du contenu sonore de manière fluide et intuitive.
 
--Interactions sociales:
+* Interactions sociales:
 
 Cette épic englobe les fonctionnalités permettant aux utilisateurs d’interagir avec le contenus d'autres utilisateurs via des likes, des commentaires et des notifications.
 
--Modération:
+* Modération:
 
 Cette épic concerne la gestion des contenus signalés et la suppression des éléments non conformes aux conditions d'utilisations. Elle garantit la qualité et la sécurité des publications.
 
