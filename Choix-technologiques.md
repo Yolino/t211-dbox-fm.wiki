@@ -20,7 +20,7 @@ La question de la technologie de stockage de données s'est rapidement posée, e
 
 # 3. Frontend
 
-**[Technologies choisies avec justification]**
+React
 
 ## 3.1 Justification du choix 
 
