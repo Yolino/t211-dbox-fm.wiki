@@ -17,6 +17,8 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 
 * Modérateur : Ce rôle consiste à pouvoir gérer la modération de l'application web. Le modérateur possède les mêmes accès que les autres utilisateurs mais avec la capacité de gérer les publications des ceux-ci.
 
+* Administrateur : Ce rôle est le plus haut de la chaine hiérarchique, il possède les permissions des autres types d'utilisateurs. L'administrateur peut, en plus, gérer les groupes de modérateur en leur donnant ce rôle ou en leur enlevant. 
+
 # 2. EPICs
 
 Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)
