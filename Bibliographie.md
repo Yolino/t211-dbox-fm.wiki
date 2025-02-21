@@ -7,12 +7,15 @@
 - [7] ostezer, Mark Drake - [SQLite vs MySQL vs PostgreSQL: A Comparison Of Relational Database Management Systems](https://www.digitalocean.com/community/tutorials/sqlite-vs-mysql-vs-postgresql-a-comparison-of-relational-database-management-systems), consulté le 19/02/25
 - [8] GeeksForGeeks - [Difference between Relational database and NoSQL](https://www.geeksforgeeks.org/difference-between-relational-database-and-nosql/), consulté le 19/02/25
 - [9] MongoDB - [Comparing MongoDB vs PostgreSQL](https://www.mongodb.com/resources/compare/mongodb-postgresql), consulté le 19/02/25
-- [10] [React Documentation - Official React Docs](https://reactjs.org/docs/getting-started.html), consulté le 19/02/2025.
-- [11] [Virtual DOM and Internals - React Docs](https://reactjs.org/docs/faq-internals.html), consulté le 19/02/2025.
-- [12] [React vs Angular vs Vue: Which Framework to Choose in 2024? - GeeksforGeeks](https://www.geeksforgeeks.org/react-vs-angular-vs-vue-which-framework-to-choose-in-2024/), consulté le 19/02/2025.
-- [13] [Why React? Key Advantages of Using React for Frontend Development - Medium](https://medium.com/@yourusername/why-react-key-advantages-of-using-react-for-frontend-development), consulté le 19/02/2025.
-- [14] [React Ecosystem: Essential Libraries and Tools - FreeCodeCamp](https://www.freecodecamp.org/news/react-ecosystem-essential-libraries-and-tools/), consulté le 19/02/2025.
-- [15] [React vs Svelte: A Detailed Comparison - LogRocket](https://blog.logrocket.com/react-vs-svelte-detailed-comparison/), consulté le 19/02/2025.
-- [16] [Common React Pitfalls and How to Avoid Them - Smashing Magazine](https://www.smashingmagazine.com/2023/05/common-react-pitfalls-how-to-avoid/), consulté le 19/02/2025.
-- [17] [React Performance Optimization Techniques - React Blog](https://reactjs.org/docs/optimizing-performance.html), consulté le 19/02/2025.
-- [18] [GraphQL with React: Best Practices - Apollo GraphQL Docs](https://www.apollographql.com/docs/react/), consulté le 19/02/2025.
+- [10] React - [React Documentation](https://reactjs.org/docs/getting-started.html), consulté le 19/02/25.
+- [11] React - [Virtual DOM and Internals](https://reactjs.org/docs/faq-internals.html), consulté le 19/02/25.
+- [12] GeeksForGeeks - [React vs Angular vs Vue: Which Framework to Choose in 2024?](https://www.geeksforgeeks.org/react-vs-angular-vs-vue-which-framework-to-choose-in-2024/), consulté le 19/02/25.
+- [13] Medium - [Why React? Key Advantages of Using React for Frontend Development](https://medium.com/@yourusername/why-react-key-advantages-of-using-react-for-frontend-development), consulté le 19/02/25.
+- [14] FreeCodeCamp - [React Ecosystem: Essential Libraries and Tools](https://www.freecodecamp.org/news/react-ecosystem-essential-libraries-and-tools/), consulté le 19/02/25.
+- [15] LogRocket - [React vs Svelte: A Detailed Comparison](https://blog.logrocket.com/react-vs-svelte-detailed-comparison/), consulté le 19/02/25.
+- [16] Smashing Magazine - [Common React Pitfalls and How to Avoid Them](https://www.smashingmagazine.com/2023/05/common-react-pitfalls-how-to-avoid/), consulté le 19/02/25.
+- [17] React Blog - [React Performance Optimization Techniques](https://reactjs.org/docs/optimizing-performance.html), consulté le 19/02/25.
+- [18] Apollo GraphQL Docs - [GraphQL with React: Best Practices](https://www.apollographql.com/docs/react/), consulté le 19/02/25.
+- [19] Dimensiona - [What is Docker and what are its advantages?](www.dimensiona.com/en/what-is-docker-and-what-are-its-advantages/), consulté le 21/02/25
+- [20] Hiren Dhaduk - [11 Powerful Docker Alternatives to Consider in 2025](https://www.simform.com/blog/docker-alternatives/), consulté le 21/02/25
+- [21] Motunrayo - [Top advantages and disadvantages of GraphQL](https://hygraph.com/blog/graphql-advantages), consulté le 21/02/25
