@@ -19,3 +19,5 @@
 - [19] Dimensiona - [What is Docker and what are its advantages?](www.dimensiona.com/en/what-is-docker-and-what-are-its-advantages/), consulté le 21/02/25
 - [20] Hiren Dhaduk - [11 Powerful Docker Alternatives to Consider in 2025](https://www.simform.com/blog/docker-alternatives/), consulté le 21/02/25
 - [21] Motunrayo - [Top advantages and disadvantages of GraphQL](https://hygraph.com/blog/graphql-advantages), consulté le 21/02/25
+- [22] Tamara Pattinson - [Relational vs Non-Relational Databases](https://www.pluralsight.com/resources/blog/software-development/relational-vs-non-relational-databases), consulté le 22/02/25
+- [23] DB-Engines - [DB-Engines Ranking](https://db-engines.com/en/ranking), consulté le 22/02/25
