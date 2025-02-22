@@ -16,7 +16,12 @@ Django est un des leaders en termes de backend, et sa simplicité d'utilisation 
 PostgreSQL
 
 ## 2.1 Justification du choix
-La question de la technologie de stockage de données s'est rapidement posée, et le problème initial fut le choix entre une base de données de type relationnel et une base de données NoSQL.
+La question de la technologie de stockage de données s'est rapidement posée, et le problème initial fut le choix entre une base de données de type relationnel et une base de données non-relationnelle. Nous avons rapidement opté pour le premier choix, car notre base de données sera amenée à être interrogée par des requêtes complexes, nécessitant une intégrité stricte des données, qui sont des avantages typiques des bases de données relationnelles <sup>[[22]](https://github.com/Yolino/t211-dbox-fm/wiki/Bibliographie)</sup> . En échange, nous perdons les avantages du non-relationnel, notamment la flexibilité et la capacité de traitement de gros flux d'informations.
+
+Une fois le type relationnel sélectionné, il a fallu choisir entre les différentes technologies. À notre échelle, il était évident de choisir une technologie open-source, étant donnée l'échelle relativement moyenne de notre projet, ainsi que les moyens disponibles. Les choix que nous avons envisagés étaient : 
+- SQLite, le SGBDR le plus simple à mettre en place, excellent en termes de légèreté, facilité d'utilisation et portabilité. Cependant, ses capacités sont limitées, notamment par son absence de gestion d'utilisateurs et de mesures de sécurité <sup>[[7]](https://github.com/Yolino/t211-dbox-fm/wiki/Bibliographie)</sup> .
+- MySQL, classé comme le SGBDR open-source le plus populaire <sup>[[23]](https://github.com/Yolino/t211-dbox-fm/wiki/Bibliographie)</sup> , bénéficie de ce fait d'un large écosystème. Il est conçu pour la simplicité, mais offre cependant des fonctionnalités de sécurité, et une rapidité excellente. MySQL présente toutefois quelques défauts, comme par exemple un manque de support pour certaines instructions SQL (telles que `FULL JOIN` <sup>[[7]](https://github.com/Yolino/t211-dbox-fm/wiki/Bibliographie)</sup> .
+- PostgreSQL, la solution la plus avancée répondant à nos besoins. Même s'il est moins populaire, et plus lourd que MySQL, nous avons sélecionné ce SGBDR pour ses avantages en termes d'intégrité complète des données, de compatibilité accrue avec les instructions SQL, et de gestion des opérations complexes, ainsi qu'un support pour des écritures simultanées.
 
 # 3. Frontend
 
