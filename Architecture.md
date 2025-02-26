@@ -53,7 +53,7 @@ backend
 # 2. Schémas, diagrammes et infos
 
 ## 2.1 Diagrammes liés à la base de données
-
+![Dev 3 (1)](https://github.com/user-attachments/assets/8fefa5ab-00ee-4745-9db4-9b3c8bb40d4f)
 [Schémas EA / Relationnel de la DB]
 [Texte expliquant les diagrammes et justifiant les choix de conception]
 
