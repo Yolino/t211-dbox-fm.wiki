@@ -65,7 +65,35 @@ backend
 
 ## 3.1 Organisation du code
 
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+```
+├── Dockerfile
+├── package-lock.json
+├── package.json
+├── tsconfig.json
+├── public
+│   ├── favicon.ico
+│   ├── index.html
+│   ├── logo192.png
+│   ├── logo512.png
+│   ├── manifest.json
+│   └── robots.txt
+├── src
+│   ├── apolloClient.ts
+│   ├── App.test.tsx
+│   ├── App.tsx
+│   ├── backup-App.tsx
+│   ├── declaration.d.ts
+│   ├── index.tsx
+│   ├── logo.svg
+│   ├── react-app-env.d.ts
+│   ├── reportWebVitals.ts
+│   ├── setupTests.ts
+│   ├── components/
+│   ├── images/
+│   ├── music/
+│   └── styles/
+└── node_modules/
+``
 
 ## 3.2 Apparence
 
