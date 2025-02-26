@@ -93,7 +93,7 @@ backend
 │   ├── music/
 │   └── styles/
 └── node_modules/
-``
+```
 
 ## 3.2 Apparence
 
