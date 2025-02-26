@@ -81,7 +81,6 @@ backend
 │   ├── apolloClient.ts
 │   ├── App.test.tsx
 │   ├── App.tsx
-│   ├── backup-App.tsx
 │   ├── declaration.d.ts
 │   ├── index.tsx
 │   ├── logo.svg
