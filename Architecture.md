@@ -12,7 +12,37 @@
 
 ## 1.1 Organisation du code
 
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+Ci-dessous se trouve la structure de notre back-end Django. On y retrouve le Dockerfile ainsi que le script `entrypoint.sh` exécuté au lancement du conteneur, le fichier `manage.py` pour la gestion du projet Django, et `requirements.txt` indiquant nos dépendances. On y trouve également le dossier `backend/` contenant la configuration du framework, avec les réglages, routes, ... Les deux dossiers restants, `content` et `moderation`, sont des apps Django, qui ont été séparées pour assurer la modularité du projet global. Ils contiennent notamment des modèles de structures de données ainsi que leur schéma GraphQL, exposant ces modèles pour les requêtes du front-end.
+```
+backend
+├── Dockerfile
+├── entrypoint.sh
+├── manage.py
+├── requirements.txt
+├── backend
+│   ├── asgi.py
+│   ├── __init__.py
+│   ├── schema.py
+│   ├── settings.py
+│   ├── urls.py
+│   └── wsgi.py
+├── content
+│   ├── admin.py
+│   ├── apps.py
+│   ├── __init__.py
+│   ├── models.py
+│   ├── schema.py
+│   ├── tests.py
+│   └── views.py
+├── moderation
+│   ├── admin.py
+│   ├── apps.py
+│   ├── __init__.py
+│   ├── models.py
+│   ├── schema.py
+│   ├── tests.py
+└── └── views.py
+```
 
 ## 1.2 Diagramme de classes UML
 
