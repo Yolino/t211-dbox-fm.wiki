@@ -12,7 +12,7 @@
 
 ## 1.1 Organisation du code
 
-Ci-dessous se trouve la structure de notre back-end Django. On y retrouve le Dockerfile ainsi que le script `entrypoint.sh` exécuté au lancement du conteneur, le fichier `manage.py` pour la gestion du projet Django, et `requirements.txt` indiquant nos dépendances. On y trouve également le dossier `backend/` contenant la configuration du framework, avec les réglages, routes, ... Les deux dossiers restants, `content` et `moderation`, sont des apps Django, qui ont été séparées pour assurer la modularité du projet global. Ils contiennent notamment des modèles de structures de données ainsi que leur schéma GraphQL, exposant ces modèles pour les requêtes du front-end.
+Ci-dessous se trouve la structure de notre back-end Django en date du `27/02/2025`. On y retrouve le Dockerfile ainsi que le script `entrypoint.sh` exécuté au lancement du conteneur, le fichier `manage.py` pour la gestion du projet Django, et `requirements.txt` indiquant nos dépendances. On y trouve également le dossier `backend/` contenant la configuration du framework, avec les réglages, routes, ... Les deux dossiers restants, `content` et `moderation`, sont des apps Django, qui ont été séparées pour assurer la modularité du projet global. Ils contiennent notamment des modèles de structures de données ainsi que leur schéma GraphQL, exposant ces modèles pour les requêtes du front-end.
 ```
 backend
 ├── Dockerfile
@@ -53,9 +53,8 @@ backend
 # 2. Schémas, diagrammes et infos
 
 ## 2.1 Diagrammes liés à la base de données
+
 ![Dev 3 (1)](https://github.com/user-attachments/assets/8fefa5ab-00ee-4745-9db4-9b3c8bb40d4f)
-[Schémas EA / Relationnel de la DB]
-[Texte expliquant les diagrammes et justifiant les choix de conception]
 
 ## 2.2 Résumé du fonctionnement général de l'application (idéalement avec un schéma)
 
@@ -65,18 +64,15 @@ backend
 
 ## 3.1 Organisation du code
 
+Voici la structure du front-end en date du `27/02/2025`. On y retrouve le Dockerfile correspondant au conteneur React, ainsi que les fichiers décrivant les dépendances requises (`package.json` et `package-lock.json`) et les configurations de packages (TypeScript, Tailwind). Le dossier `public/` dispose de plusieurs fichiers tels que `robots.txt` ou `index.html`, et le plus important , `src/`, contient principalement nos composants TSX permettant de construire le HTML côté client. Le dossier `node_modules/` est vide dans notre File System, car ils sont gérés directement par Docker comme un volume à part.
 ```
+frontend
 ├── Dockerfile
 ├── package-lock.json
 ├── package.json
 ├── tsconfig.json
 ├── public
-│   ├── favicon.ico
-│   ├── index.html
-│   ├── logo192.png
-│   ├── logo512.png
-│   ├── manifest.json
-│   └── robots.txt
+│   └── ...
 ├── src
 │   ├── apolloClient.ts
 │   ├── App.test.tsx
