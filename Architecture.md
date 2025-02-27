@@ -92,5 +92,4 @@ frontend
 
 ## 3.2 Apparence
 
-[Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
-
+![Maquette Front-end](https://github.com/user-attachments/assets/26abc916-b893-4395-b42b-fadc95a425b6)
