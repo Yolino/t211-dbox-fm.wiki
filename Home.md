@@ -34,5 +34,5 @@ Réseau social de partage de fichiers audio destiné au public, disposant notamm
 * [Fichier de suivi](https://url_to_fill)
 * [Documentation de l'API](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
-* ...
+* [Django test documentation](https://docs.djangoproject.com/en/5.1/topics/testing/overview/)
 
