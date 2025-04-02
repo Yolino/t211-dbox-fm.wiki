@@ -13,7 +13,7 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 
 ## Description du projet
 
-Réseau social de partage de fichiers audio destiné au public, disposant notamment de mécanismes d'up- et downvotes, d'abonnement à un autre utilisateur
+Réseau social de partage de fichiers audio tels que des musiques ou des podcasts, destiné au public, disposant notamment de mécanismes de like, d'abonnement à un autre utilisateur
 
 ## Technologies choisies
 
@@ -24,7 +24,7 @@ Réseau social de partage de fichiers audio destiné au public, disposant notamm
 
 ## Site du projet
 
-[Accès au site du projet](https://url_to_fill)
+[Accès au site du projet](http://dbox-fm.be/)
 
 
 ## Liens vers les outils
