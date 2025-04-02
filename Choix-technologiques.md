@@ -1,7 +1,5 @@
 # Résumé coaching 2c 
-# 1. Backend
-
-Django
+# 1. Backend - Django
 
 ## 1.1 Justification du choix 
 
@@ -11,9 +9,7 @@ Django est un des leaders en termes de backend, et sa simplicité d'utilisation 
 - Par rapport à ExpressJS, Django rajoute de la complexité car il nécessite d'ajouter un langage de programmation à la stack (car le frontend emploie JavaScript), et dispose également d'une communauté moindre comparée à celle d'Express. Cependant, la philosophie minimaliste d'Express ne convient pas forcément à notre use case, là où Django est un réel avantage en termes d'intégration. La structure que nous amène Django est également un point positif qui nous a écarté d'Express <sup>[[4]](https://github.com/Yolino/t211-dbox-fm/wiki/Bibliographie)</sup> .
 - Ruby on Rails aurait également pu nous apporter des avantages, grâce à sa rapidité de développement très intéressante. Cependant, son manque de flexibilité et ses faibles performances nous ont amenés à nous tourner vers Django, qui est une meilleure alternative à ce niveau <sup>[[5]](https://github.com/Yolino/t211-dbox-fm/wiki/Bibliographie)</sup> .
 
-# 2. Backend : base de données
-
-PostgreSQL
+# 2. Backend : base de données - PostgreSQL
 
 ## 2.1 Justification du choix
 La question de la technologie de stockage de données s'est rapidement posée, et le problème initial fut le choix entre une base de données de type relationnel et une base de données non-relationnelle. Nous avons rapidement opté pour le premier choix, car notre base de données sera amenée à être interrogée par des requêtes complexes, nécessitant une intégrité stricte des données, qui sont des avantages typiques des bases de données relationnelles <sup>[[22]](https://github.com/Yolino/t211-dbox-fm/wiki/Bibliographie)</sup> . En échange, nous perdons les avantages du non-relationnel, notamment la flexibilité et la capacité de traitement de gros flux d'informations.
@@ -23,9 +19,7 @@ Une fois le type relationnel sélectionné, il a fallu choisir entre les différ
 - MySQL, classé comme le SGBDR open-source le plus populaire <sup>[[23]](https://github.com/Yolino/t211-dbox-fm/wiki/Bibliographie)</sup> , bénéficie de ce fait d'un large écosystème. Il est conçu pour la simplicité, mais offre cependant des fonctionnalités de sécurité, et une rapidité excellente. MySQL présente toutefois quelques défauts, comme par exemple un manque de support pour certaines instructions SQL (telles que `FULL JOIN` <sup>[[7]](https://github.com/Yolino/t211-dbox-fm/wiki/Bibliographie)</sup> .
 - PostgreSQL, la solution la plus avancée répondant à nos besoins. Même s'il est moins populaire, et plus lourd que MySQL, nous avons sélecionné ce SGBDR pour ses avantages en termes d'intégrité complète des données, de compatibilité accrue avec les instructions SQL, et de gestion des opérations complexes, ainsi qu'un support pour des écritures simultanées <sup>[[7]](https://github.com/Yolino/t211-dbox-fm/wiki/Bibliographie)</sup> .
 
-# 3. Frontend
-
-React
+# 3. Frontend - React
 
 ## 3.1 Justification du choix 
 
@@ -36,9 +30,7 @@ Enfin, bien que **Svelte** soit performant, il est moins établi que React, ce q
 
 Cependant, React présente quelques **inconvénients**. Sa courbe d'apprentissage initiale peut être intimidante, notamment à cause de concepts comme le JSX, les hooks et la gestion d'état, qui nécessitent un temps d'adaptation. De plus, React étant une bibliothèque et non un framework complet, il faut souvent recourir à des bibliothèques tierces pour des fonctionnalités avancées (notamment Apollo Client pour nos requêtes). Cela peut ajouter de la complexité à la configuration initiale du projet. Enfin, bien que React soit performant, une mauvaise gestion des composants ou des rendus inutiles peut entraîner des problèmes de performance dans des applications très complexes <sup>[[16]](https://github.com/Yolino/t211-dbox-fm/wiki/Bibliographie)</sup> .
 
-# 4. API
-
-GraphQL + REST
+# 4. API - GraphQL + REST
 
 ## 4.1 Justification du choix
 
