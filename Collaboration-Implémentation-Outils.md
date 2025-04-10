@@ -46,6 +46,10 @@ QUALITE DU CODE [A COMPLETER CI-DESSOUS]
 
 _[Présentation de la manière dont votre groupe s'organise : réunions, communications, planification...]_
 
+
+Notre organisation n'est pas fixe mais nous tachons de communiquer le plus souvent entre nous, que ce soit depuis chez nous ou à l'EPHEC.
+Nous planifions les tâches à réaliser pour chaque semaine afin que chacun d'entre nous sache les priorités à aborder.
+
 # 2. Ambiance dans le groupe
 
 _[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comment le avez-vous résolus ? Est-ce que tout le monde a l'impression que le groupe est suffisamment organisé ? Que les autres travaillent suffisamment ? Sinon, quelles solutions aimeriez-vous mettre en place ?]_
@@ -57,18 +61,27 @@ _[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comme
 
 _[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
 
+Projet github.
+
 ## 3.2 Gestionnaire de temps
 
+Projet github.
+
 ## 3.3 Outils de communication et de partage
+
+Discord
 
 ## 3.4 Outils de développement
 
 _[IDE, extensions, test, etc...]_
 
+Vscode, vim, git.
+
 ## 3.5 Autres outils
 
 _[Quels autres outils ont été utilisés?  Pourquoi?]_
 
+/
 
 # 4. Qualité du code
 
