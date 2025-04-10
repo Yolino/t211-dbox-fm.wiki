@@ -20,7 +20,7 @@ Comme mentionné dans nos [choix technologiques](https://github.com/Yolino/t211-
 
 - REST : nous sert pour récupérer les fichiers (audio et images) de manière plus efficace que GraphQL, mais également pour la récupération du programme "radio" par notre station réalisée dans le cadre du [projet d'électronique](https://github.com/Sleeeee/t207-dbox-fm/), étant donné que le Raspberry Pi Pico n'a pas de client GraphQL intégré
 
-## 2. Documentation de l'API
+## 2a. Documentation de l'API GraphQL
 
 Chaque application possède individuellement son système de query et mutation :
  
@@ -332,6 +332,35 @@ Mutation
 ```
 L'application de modération n'est pas encore implémentée, étant donné que cette fonctionnalité est de priorité secondaire
 ```
+
+## 2b. Documentation de l'API REST
+
+- GET /audio/{pk}/
+  - Récupère le fichier audio associé à une publication.
+  - URL: /audio/{pk}/
+  - Paramètres d'URL:
+    - pk: ID de la publication (entier)
+  - Réponse réussie:
+    - Code: 200 OK
+    - Contenu: Flux du fichier audio
+    - Type de contenu: audio/mpeg
+  - Réponses d'erreur:
+    - Code: 404 Not Found
+      - Contenu: {"detail": "Audio not found"}
+      - Condition: La publication avec l'ID spécifié n'existe pas
+    - Code: 403 Forbidden
+      - Contenu: {"detail": "This Publication has been banned. You can no longer access it"}
+      - Condition: La publication a été bannie
+
+- GET /schedule/
+  - Récupère la liste complète des programmations.
+  - URL: /schedule/
+  - Paramètres: Aucun
+  - Réponse réussie:
+    - Code: 200 OK
+    - Contenu: Liste des objets de programmation
+    - Format: `[{"id": integer, "publication": integer, "time": datetime}, ...]`
+
 
 ## 3. Outils utilisés pour développer et tester l'API 
 - Frontend : Apollo Client est le module utilisé par le client pour envoyer les queries/mutations et traiter leurs réponses
