@@ -13,20 +13,14 @@
 
 [Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
 
-Le serveur choisi est le VPS de Nathan Colson fourni pour le cours d'administration système et réseaux II. Le VPS possède un coeur virtuel, 20 Go de stockage, fournis par OVH.
+Le serveur choisi est un des VPS fourni pour le cours d'administration système et réseaux II. Le VPS possède un coeur virtuel, 20 Go de stockage, hébergé chez OVH.
 
-## 2. Choix du serveur d'hébergement
-
-[Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
-
-Le serveur est fourni par l'EPHEC pour le cours d'administration système et réseaux II et est accessible pour le cours de Développement Web III.
-
-## 3. Technique de déploiement
+## 2. Technique de déploiement
 
 [Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
 
-Le projet a une branche de développement et une branche de production. Lors de la mise en production, on fige les dockers et on compile les fichiers React, ensuite, on push les dockers sur Dockerhub pour ensuite les récupérer sur le VPS. Pour lancer le projet, il suffit de changer l'image utilisée par le composant et de faire un ``docker compose up --build``.
+Le projet a une branche de développement et une branche de production. Lors de la mise en production, on compile premièrement les fichiers React, avant de figer les conteneurs, pour enfin push les dockers sur Docker Hub et les récupérer sur le VPS. Pour lancer le projet, il suffit de changer l'image utilisée par le Docker Compose et de faire un ``docker compose up --build``.
 
 ## 4. Automatisation (CI/CD)
 
-
+Nous n'avons pas encore automatisé la mise en production
