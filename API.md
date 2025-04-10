@@ -288,7 +288,50 @@ Mutation
 
 ### Live
 
+Types
+- SchedulingType
+  - id: ID
+  - publication: Publication
+  - time: DateTime (date et heure de programmation)
+
+Query
+- schedule(date: Date)
+  - Renvoie la liste des programmations pour une date spécifique.
+  - Paramètres:
+    -date: Date optionnelle (utilise la date actuelle si non spécifiée)
+  - Réponse: [SchedulingType]
+
+Mutation
+- create_scheduling(publication_id: Int!, time: DateTime!)
+  - Crée une nouvelle programmation.
+  - Paramètres:
+    - publication_id: ID de la publication à programmer
+    - time: Date et heure de la programmation
+  - Réponse: { scheduling: SchedulingType }
+  - Erreurs:
+    - L'utilisateur n'est pas authentifié
+    - L'utilisateur n'a pas les permissions requises
+    - La date et l'heure sont déjà passées
+    - La publication n'existe pas
+  - Note: Nécessite la permission "live.add_scheduling"
+
+- delete_scheduling(scheduling_id: Int!)
+  - Supprime une programmation existante.
+  - Paramètres:
+    - scheduling_id: ID de la programmation à supprimer
+  - Réponse: { success: Boolean }
+  - Erreurs:
+    - L'utilisateur n'est pas authentifié
+    - L'utilisateur n'a pas les permissions requises
+    - La programmation n'existe pas
+    - La date et l'heure de la programmation sont déjà passées
+  - Note: Nécessite la permission "live.delete_scheduling"
+
 ### Moderation
+
+```
+L'application de modération n'est pas encore implémentée, étant donné que cette fonctionnalité est de priorité secondaire
+```
 
 ## 3. Outils utilisés pour développer et tester l'API 
 - Frontend : Apollo Client est le module utilisé par le client pour envoyer les queries/mutations et traiter leurs réponses
