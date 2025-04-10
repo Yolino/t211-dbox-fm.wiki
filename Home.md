@@ -26,6 +26,7 @@ Réseau social de partage de fichiers audio tels que des musiques ou des podcast
 
 [Accès au site du projet](http://dbox-fm.be/)
 
+[Vidéo de présentation du projet final](https://youtu.be/vWJfGr6Mhs8)
 
 ## Liens vers les outils
 
@@ -33,6 +34,5 @@ Réseau social de partage de fichiers audio tels que des musiques ou des podcast
 * [Gestionnaire de temps](https://url_to_fill)
 * [Fichier de suivi](https://url_to_fill)
 * [Documentation de l'API](https://url_to_fill)
-* [Vidéo de présentation du projet final](https://url_to_fill)
 * [Django test documentation](https://docs.djangoproject.com/en/5.1/topics/testing/overview/)
 
