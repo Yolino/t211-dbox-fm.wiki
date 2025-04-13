@@ -23,4 +23,8 @@ Le projet a une branche de développement et une branche de production. Lors de 
 
 ## 4. Automatisation (CI/CD)
 
-Nous n'avons pas encore automatisé la mise en production
+### 4.1 Passage en production
+Nous avons réfléchi au sujet d'automatiser la mise en production directement sur le VPS. Cependant, étant donné l'importance de la procédure, des conséquences dûes à des erreurs (mise hors ligne du site par exemple), comparées à la simplicité d'exécution amenée par la conteneurisation, notre décision finale fut de passer du staging à la production manuellement.
+
+### 4.2 Génération de certificats SSL/TLS
+Nous avons mis en oeuvre un système de génération automatisée de certificats Let's Encrypt via Certbot, et plus particulièrement sa version Docker. Pour cela, nous avons configurés deux bind mounts, disponible dans le dossier `./certbot`, reliés au conteneur `nginx` (en read-only pour récupérer et servir les certificats), et au conteneur `certbot` (en read-write pour générer les certificats et les placer sur le File System de l'hôte).
