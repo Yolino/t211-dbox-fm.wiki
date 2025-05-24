@@ -1,7 +1,7 @@
 # Introduction
 Nous avons décidé de mettre en place un service de centralisation des logs, ainsi qu'un monitoring basique. Cela nous offre de nombreux avantages, notamment une méthode rapide et efficace de détection et d'analyse des problèmes potentiels, une optimisation du temps de réaction, et des possibilités d'amélioration continue en observant le comportement des utilisateurs.
 
-# Stack
+# Choix de la stack
 ## ELK (ElasticSearch, Logstash, Kibana)
 Disposant de peu de connaissances sur les différentes options technologiques disponibles pour notre cas d'utilisation, nous nous sommes rapidement tournés vers notre cours d'administration de systèmes et réseau, recommendant la stack ELK, réputée pour sa robustesse et sa richesse en termes de fonctionnalités. Nous sommes parvenus à intégrer les différents services à notre infrastructure Docker en développement, ainsi qu'en staging. Cependant, lorsque nous avons tenté d'effectuer la mise en production, nous avons dû faire face à de gros problèmes de performances, et ELK, en plus de tourner très difficilement, empiétait sur les performances nécessaires pour l'application même. Nous avons tenté de délocaliser la stack sur un second serveur, mais même seule, les programmes souffraient du manque de performances, et la récupération des logs était très saccadée, voire incomplète. Nous avons donc été contraints d'abandonner ELK, dans la mesure où nous préférions opter pour des technologies plus légères plutôt que d'upgrade le serveur.
 
@@ -22,7 +22,106 @@ Sur le VPS de monitoring, Loki et Grafana, également sous forme de conteneurs, 
 ![logging](https://github.com/user-attachments/assets/d28d8c01-e809-4152-873d-d7d5dfd5c824)
 
 # Configuration
+Pour plus d'explications sur le comportement des services, la [documentation officielle de Grafana Labs](https://grafana.com/docs/) est très user-friendly et riche en informations.
+
 ## Loki
+
 ## Alloy
+Le service Alloy nécessite peu de configuration au niveau de l'infrastructure. Nous avons monté plusieurs volumes dans le conteneur pour lui permettre de travailler. Nous y retrouvons un volume standard pour la persistance de ses données, son fichier de configuration, un accès à la socket du Docker Engine pour récupérer les logs et healthcheks des conteneurs, et enfin, un accès au fichier d'output des healthchecks Docker.
+```
+alloy:
+  ...
+  volumes:
+    - prod_alloy_data:/var/lib/alloy/data
+    - ./alloy/config.alloy:/etc/alloy/config.alloy
+    - /var/run/docker.sock:/var/run/docker.sock
+    - /var/log/docker-health.log:/var/log/docker-health.log
+  ...
+```
+Les healthchecks sont effectués par le système hôte grâce à un cron job : 
+```
+*/5 * * * * docker ps --format "timestamp=$(date -Iseconds) container={{.Names}} status={{.Status}}" >> /var/log/docker-health.log 2>&1
+```
+Il a pour objectif de vérifier le statut de santé des conteneurs toutes les cinq minutes. Alloy sera chargé d'envoyer ces données à Loki, de manière similaire à un heartbeat. Nous ne nous attarderons pas sur les healthchecks des différents conteneurs qui peuvent être consulté sur [le fichier Compose](https://github.com/Yolino/t211-dbox-fm/blob/prod/compose.yaml).
+
+La logique principale est présente dans une pipeline contenue dans le fichier `config.alloy` : 
+```
+discovery.docker "containers" {
+  host = "unix:///var/run/docker.sock"
+  refresh_interval = "5s"
+}
+
+discovery.relabel "containers" {
+  targets = []
+  rule {
+    target_label = "job"
+    replacement = "docker"
+  }
+  rule {
+    source_labels = ["__meta_docker_container_name"]
+    regex = "/(.*)"
+    target_label = "container"
+  }
+}
+
+loki.source.docker "containers" {
+  host = "unix:///var/run/docker.sock"
+  targets = discovery.docker.containers.targets
+  relabel_rules = discovery.relabel.containers.rules
+  forward_to = [loki.write.grafana_loki.receiver]
+}
+
+local.file_match "docker_health" {
+  path_targets = [{"__path__" = "/var/log/docker-health.log"}]
+}
+
+loki.source.file "docker_health" {
+  targets = local.file_match.docker_health.targets
+  forward_to = [loki.process.docker_health.receiver]
+  tail_from_end = true
+}
+
+loki.process "docker_health" {
+ stage.static_labels {
+    values = {
+      job = "docker_health",
+    }
+  }
+  forward_to = [loki.write.grafana_loki.receiver]
+}
+
+loki.write "grafana_loki" {
+  endpoint {
+    url = "http://10.0.0.1:3100/loki/api/v1/push"
+  }
+}
+```
+Chaque bloc de code, appelé "composant", possède un rôle unique et agit comme une chaine. Ici, nous avons une source `loki.source.docker.containers`, qui représente le flux de logs des conteneurs. Ce flux est récupéré sur les conteneurs `discovery.docker.containers` liés à la socket Docker, et passent par une étape d'étiquetage définie par `discovery.relabel.containers`, qui a pour but de tagger les logs avec un job (type de log) `docker` et le nom du conteneur. Ces étiquettes permettent une structuration des logs et sont la base du filtrage pour nos visualisations avec Grafana. Une fois étiquetés, les logs sont simplement forwardés au conteneur Loki à travers le VPN.
+
+On retrouve également une seconde source d'information, `loki.source.file.docker_health`, provenant du fichier de logs des healthchecks. Les logs seront étiquetés avec un job `docker_health`, et seront également transmis à l'instance de Loki.
+
 ## Grafana
+L'intégralité de notre configuration initiale de Grafana est réalisée depuis le fichier Compose grâce à des variables d'environnement, comme affiché ci-dessous. Nous remarquons qu'il a été nécessaire d'adapter la racine du serveur à notre cas d'usage où Grafana est servi comme une sous-URL. Il est également nécessaire d'autoriser les requêtes Cross-Origin venant de notre site pour permettre au service de fonctionner correctement. Notons ici que Grafana n'est exposé que sur l'interface réseau du VPN (`10.0.0.1`), pour éviter d'être contacté depuis l'extérieur, et donc sans passer par le reverse proxy et son authentification.
+```
+grafana:
+    container_name: grafana
+    environment:
+      - GF_SERVER_ROOT_URL=https://dbox-fm.be/grafana
+      - GF_SERVER_SERVE_FROM_SUB_PATH=true
+      - GF_PATHS_PROVISIONING=/etc/grafana/provisioning
+      - GF_FEATURE_TOGGLES_ENABLE=alertingSimplifiedRouting,alertingQueryAndExpressionsStepMode
+      - GF_CORS_ENABLED=true
+      - GF_CORS_ALLOW_ORIGINS=https://dbox-fm.be
+    env_file:
+      - .secrets/grafana.env
+    image: grafana/grafana:11.2.10
+    volumes:
+      - grafana_data:/var/lib/grafana
+    ports:
+      - "10.0.0.1:3000:3000"
+    networks:
+      - loki
+    restart: always
+```
+
 ## Intégration à notre application
