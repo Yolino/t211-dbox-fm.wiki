@@ -15,6 +15,7 @@ En effectuant des recherches sur une solution légère (en comparaison avec ELK)
 - Grafana : Logiciel de visualisation des données permettant d'effectuer des recherches avancées sur les données contenues dans Loki, ainsi que de générer des visuels permettant un monitoring global de l'application.
 
 # Infrastructure
+![logging](https://github.com/user-attachments/assets/d28d8c01-e809-4152-873d-d7d5dfd5c824)
 
 # Configuration
 ## Loki
