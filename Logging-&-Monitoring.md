@@ -125,3 +125,5 @@ grafana:
 ```
 
 ## Intégration à notre application
+
+# Visualisation des données
