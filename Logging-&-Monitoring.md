@@ -25,6 +25,44 @@ Sur le VPS de monitoring, Loki et Grafana, également sous forme de conteneurs, 
 Pour plus d'explications sur le comportement des services, la [documentation officielle de Grafana Labs](https://grafana.com/docs/) est très user-friendly et riche en informations.
 
 ## Loki
+La configuration de Loki est minimale et confère un comportement basique d'ingestion de logs. Comme indiqué ci-dessous, le serveur écoute sur le port 3100 de son interface virtuelle exposée au VPN : 
+```
+server:
+  http_listen_address: 10.0.0.1  # VPN IP
+  http_listen_port: 3100
+  grpc_listen_port: 9095
+
+ingester:
+  lifecycler:
+    ring:
+      kvstore:
+        store: inmemory
+      replication_factor: 1
+  chunk_idle_period: 5m
+  max_chunk_age: 1h
+
+schema_config:
+  configs:
+    - from: 2024-01-01
+      store: boltdb-shipper
+      object_store: filesystem
+      schema: v11
+      index:
+        prefix: index_
+        period: 24h
+
+storage_config:
+  boltdb_shipper:
+    active_index_directory: /tmp/loki/index
+    cache_location: /tmp/loki/boltdb-cache
+    shared_store: filesystem
+  filesystem:
+    directory: /tmp/loki/chunks
+
+limits_config:
+  reject_old_samples: true
+  reject_old_samples_max_age: 168h
+```
 
 ## Alloy
 Le service Alloy nécessite peu de configuration au niveau de l'infrastructure. Nous avons monté plusieurs volumes dans le conteneur pour lui permettre de travailler. Nous y retrouvons un volume standard pour la persistance de ses données, son fichier de configuration, un accès à la socket du Docker Engine pour récupérer les logs et healthcheks des conteneurs, et enfin, un accès au fichier d'output des healthchecks Docker.
