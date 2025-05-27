@@ -15,10 +15,12 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 
 Réseau social de partage de fichiers audio tels que des musiques ou des podcasts, destiné au public, disposant de fonctionnalités de gestion d'utilisateurs et du contenu, de réaction aux publications, de modération ainsi qu'une page destinée à une radio amateure reliée à notre [projet d'électronique](https://github.com/Sleeeee/t207-dbox-fm).
 
+En plus des tâches demandées dans le cadre du projet, nous avons également mis en place une [architecture intégralement conteneurisée](https://github.com/Yolino/t211-dbox-fm/wiki/Workflow-Docker) dès les premières étapes du projet, ainsi qu'un [système de monitoring](https://github.com/Yolino/t211-dbox-fm/wiki/Logging-&-Monitoring) avec la stack LAG.
+
 ## Technologies choisies
 
 * Backend : Django
-* Frontend : React + Tailwind
+* Frontend : React + TailwindCSS
 * API : GraphQL (Graphene + Apollo Client) + REST (Django REST Framework)
 * Database : PostgreSQL
 
