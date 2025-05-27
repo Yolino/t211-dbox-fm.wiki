@@ -4,7 +4,7 @@
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
- Carmo Silveirinha Tiago  |  Yolino  | [Lien US] | [Lien US] 
+ Carmo Silveirinha Tiago  |  Yolino  | [V0](https://github.com/Yolino/t211-dbox-fm/wiki/2b.-Epic-Us-Backlog) | [Lien](https://ephec-my.sharepoint.com/:v:/r/personal/he202394_students_ephec_be/Documents/2025-05-14%2017-09-40.mkv?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=T6ya3j) 
  Colson Nathan  | NathanColson | [Lien US] | [Lien US] 
  Hertmans Mathéo  | Matheo-hrts | [Lien US] | [Lien US] 
  Stas Justin  | Sleeeee | [Lien US] | [Lien US] 
