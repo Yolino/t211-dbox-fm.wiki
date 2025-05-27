@@ -13,13 +13,13 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 
 ## Description du projet
 
-Réseau social de partage de fichiers audio tels que des musiques ou des podcasts, destiné au public, disposant notamment de mécanismes de like, d'abonnement à un autre utilisateur
+Réseau social de partage de fichiers audio tels que des musiques ou des podcasts, destiné au public, disposant de fonctionnalités de gestion d'utilisateurs et du contenu, de réaction aux publications, de modération ainsi qu'une page destinée à une radio amateure reliée à notre [projet d'électronique](https://github.com/Sleeeee/t207-dbox-fm).
 
 ## Technologies choisies
 
 * Backend : Django
-* Frontend : React
-* API : GraphQL + REST
+* Frontend : React + Tailwind
+* API : GraphQL (Graphene + Apollo Client) + REST (Django REST Framework)
 * Database : PostgreSQL
 
 ## Site du projet
