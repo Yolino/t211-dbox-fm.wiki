@@ -7,7 +7,7 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
  Carmo Silveirinha Tiago  |  Yolino  | [Lien US] | [Lien US]
  Colson Nathan  | NathanColson | [Lien US] | [Lien US] 
  Hertmans Mathéo  | Matheo-hrts | [Lien US] | [Lien US] 
- Stas Justin  | Sleeeee | [V0](https://github.com/Yolino/t211-dbox-fm/wiki/2b.-Epic-Us-Backlog) | [Lien](https://ephec-my.sharepoint.com/:v:/r/personal/he202394_students_ephec_be/Documents/2025-05-14%2017-09-40.mkv?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=T6ya3j)
+ Stas Justin  | Sleeeee | [V0](https://github.com/Yolino/t211-dbox-fm/wiki/2b.-Epic-Us-Backlog) | [Lien](https://ephec-my.sharepoint.com/:v:/g/personal/he202394_students_ephec_be/EbrToN0w2GdKo9obB75b4ZsBhekEtA4XJqCCUFco8vmhQg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=5EaU5i)
  Vandermeulen Arnaud  | Nineuja | [Lien US] | [Lien US] 
 
 
