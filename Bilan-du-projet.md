@@ -14,14 +14,20 @@ _[Y a-t-il eu des changements d'architecture durant le projet, pour quelles rais
 _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]_
 
 ## Global 
+Nous trouvons que d'un point de vue objectif, le projet est bien abouti en comparaison avec les attentes initiales : nous avons respecté les deadlines, implémenté l'intégralité des fonctionnalités prévues (must-have et nice-to-have), et nous avons même pris le temps d'investir plus de temps que nécessaire dans les aspects qui nous intéressaient, comme par exemple la conteneurisation, la responsiveness, un contrôle un peu plus poussée des accès (voir [Sécurisation](https://github.com/Yolino/t211-dbox-fm/wiki/9.-Securisation)), et le [monitoring](https://github.com/Yolino/t211-dbox-fm/wiki/Logging-&-Monitoring) que nous affectionnons particulièrement.
 
-## Etudiant 1
+Nous avons également porté un grand intérêt aux remarques, critiques et pistes d'amélioration proposées par notre coach, Monsieur Ramsamy. Bénéficier de son feedback nous a énormément apporté car il était constructif, réaliste, et nous permettait d'améliorer continuellement notre application tout en travaillant sur la suite des fonctionnalités comme le veulent les pratiques Agile. Nous avons implémenté une majorité de ses suggestions, et estimons que cela est un point positif qui peut être bénéfique dans de réels rapports avec un client/chef de projet.
 
-## Etudiant 2
+## Arnaud
 
-## Etudiant 3
+## Justin
+Si je devais mettre quelque chose en avant par rapport à ma participation, je dirais que c'est mon investissement et la quantité de code -produit, sans pour autant en négliger la qualité (cfr insights du repository). Cela m'a pris beaucoup de temps pendant le quadrimestre et m'a permis d'apprendre énormément de concepts qui étaient assez flous avant de les mettre en pratique, et j'espère que ce dépassement pourra être valorisé. Quelques réalisations particulières qui pourraient démarquer mon travail sont la mise en place de l'infrastructure Docker et par la suite du monitoring avec Arnaud, la gestion de plusieurs cycles de déploiement, l'implémentation de plusieurs mesures de sécurité cohérentes.
 
-## Etudiant 4
+## Mathéo
+
+## Nathan
+
+## Tiago
 
 # 3. Bilan de la Collaboration
 
