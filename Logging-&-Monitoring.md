@@ -162,6 +162,14 @@ grafana:
     restart: always
 ```
 
-## Intégration à notre application
+# Fonctionnement
+## Traitement des logs
+### Format
+Lorsqu'un log est récupéré par Alloy, nous effectuons un traitement préalable pour uniformiser correctement l'information, et ainsi simplifier sa visualisation. Cela passe premièrement par l'étiquetage, comme expliqué plus tôt. Voici les différents types de labels que nous attribuons : 
+- `job` : présent sur tous les logs, précise la nature globale du message (`docker` pour les logs applicatifs, `docker_health` pour les healthchecks)
+- `container` : pour les logs applicatifs, identifie l'émetteur du log par son nom de conteneur (`dbox-frontend`, `dbox-backend`, ...)
 
-# Visualisation des données
+### Synchronisation des horloges
+Avec des horloges désynchronisées, un système de centralisation de logs perdrait tout son sens, car il a pour objectif de permettre une traçabilité des suites d'évènements. En effet, si deux sources différentes émettent des logs physiquement en même temps, mais avec une ou plusieurs heures de décalage virtuel, il devient fastidieux dans une petite application, et réalistiquement impossible à plus grande échelle, de retracer les actions et réponses du système.
+
+## Visualisation des données
