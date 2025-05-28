@@ -163,13 +163,40 @@ grafana:
 ```
 
 # Fonctionnement
-## Traitement des logs
+## Émission et acquisition des logs
+Comme expliqué plus haut, Alloy dispose d'un accès à la socket Docker, ce qui lui permet 
+d'accéder aux logs de l'ensemble de nos conteneurs en autonomie. Étant donné que Docker possède une fonctionnalité intégrée de logging, nous n'avons simplement qu'à émettre nos logs en `stdout` de chaque conteneur (ce qui est fait de base, mais également renforcé par l'utilisation du package `logging` en Python et de l'instruction `access_log` de nginx).
+
+En ce qui concerne les healthchecks, nous avons exploré l'option d'employer l'accès à la socket Docker pour récupérer les états de santé. Cependant, nous sommes tombés face à une limitation de l'intégration de Loki avec Alloy, par l'impossibilité de faire tourner des processus périodiquement (ce qui était possible avec Alloy + Prometheus). Nous avons donc trouvé une solution alternative, qui consiste à placer Alloy en surveillance d'un fichier avec `loki.source.file`. Il ne reste plus qu'à faire tourner un cron job qui a pour objectif d'écrire dans ce fichier.
+
+Ces deux méthodes de récupération diffèrent de notre approche précédente avec la stack ELK, où nous avions configuré Django et nginx pour transférer eux-mêmes les logs au serveur Logstash, qui se chargeait alors du traitement.
+
+## Traitement
 ### Format
-Lorsqu'un log est récupéré par Alloy, nous effectuons un traitement préalable pour uniformiser correctement l'information, et ainsi simplifier sa visualisation. Cela passe premièrement par l'étiquetage, comme expliqué plus tôt. Voici les différents types de labels que nous attribuons : 
+Lorsqu'un log est émis en `stdout` d'un conteneur puis récupéré par Alloy, nous effectuons un traitement préalable pour uniformiser correctement l'information, et ainsi simplifier sa visualisation. Cela passe premièrement par l'étiquetage, comme expliqué plus tôt. Voici les différents types de labels que nous attribuons : 
 - `job` : présent sur tous les logs, précise la nature globale du message (`docker` pour les logs applicatifs, `docker_health` pour les healthchecks)
 - `container` : pour les logs applicatifs, identifie l'émetteur du log par son nom de conteneur (`dbox-frontend`, `dbox-backend`, ...)
 
+Nous tirons profit des différents niveaux de sévérité proposés par le package `logging` pour Django. Ces niveaux permettent d'ajouter du contexte aux logs, et en plus de permettre une lecture plus simple, il est possible d'effectuer un tri sur ces derniers. Voici un exemple d'instructions de logging dans notre code :
+```
+user = authenticate(username=username, password=password)
+  if user:
+    login(info.context, user)
+    logger.info(f"{user} (id {user.id}) just connected from {get_client_ip(info.context)}")
+    return LoginUser(success=True, user=user)
+  else:
+    logger.warning(f"Failed authentication with username {username} from {get_client_ip(info.context)}")
+    raise GraphQLError("Invalid credentials")
+```
+Dans cette implémentation d'une connexion d'un utilisateur à un compte, nous faisons bon usage des niveaux d'importance. Si la connexion est réussie, nous émettons un log d'information. Cependant, si les credentials ne correspondent pas, nous entrons cela comme un avertissement, il s'agit peut-être d'un utilisateur malveillant.
+
+Notre format est pour l'instant imparfait et pourrait subir d'importantes améliorations, parmi lesquelles la première serait un passage complet au JSON. Avec des logs relativement simples, il est encore possible d'effectuer des traitements efficaces sur les chaines de caractères notamment grâce aux expressions régulières, mais nous atteindrons une limitation en termes de scaling. Ce changement de format nous permettrait une manipulation aisée de l'information, avec la possibilité d'extraire aisément des propriétés afin de les traiter depuis Grafana.
+
 ### Synchronisation des horloges
 Avec des horloges désynchronisées, un système de centralisation de logs perdrait tout son sens, car il a pour objectif de permettre une traçabilité des suites d'évènements. En effet, si deux sources différentes émettent des logs physiquement en même temps, mais avec une ou plusieurs heures de décalage virtuel, il devient fastidieux dans une petite application, et réalistiquement impossible à plus grande échelle, de retracer les actions et réponses du système.
+
+Pour permettre une synchronisation simple, Alloy ajoute automatiquement le timestamp de son ingestion avant de l'envoyer à Loki. Cela permet de réduire grandement l'impact d'un décalage entre plusieurs horloges. C'est le cas de notre application, où nous nous fions majoritairement au timestamp annoté par la pipeline plutôt que celui émis par nginx, Django et les autres.
+
+Cependant, un tel système n'est pas parfait et peut rencontrer des limites. Et si Alloy recevait une grande quantité de logs d'un conteneur, et pendant qu'il traite ces derniers, d'autres conteneurs envoyaient de l'information ? Ou si Alloy expérimentait des problèmes pour une raison ou une autre, qui le forceraient à faire une pause ou à redémarrer ? Dans ces situations, les logs émis seraient étiquetés avec un timestamp décalé, ou encore pire, ils pourraient ne plus être ordonnés (par exemple si plusieurs serveurs Alloy traitent les informations de conteneurs différents). Pour annuler ces problèmes, il est possible de synchroniser les horloges internes des conteneurs avec NTP (Network Time Protocol). Cela assurerait alors la cohérence des timestamps internes des applications, et il serait donc possible d'utiliser ceux-ci plutôt que ceux ajoutés par Alloy.
 
 ## Visualisation des données
