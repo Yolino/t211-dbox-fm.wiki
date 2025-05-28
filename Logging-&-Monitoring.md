@@ -172,6 +172,7 @@ En ce qui concerne les healthchecks, nous avons exploré l'option d'employer l'a
 Ces deux méthodes de récupération diffèrent de notre approche précédente avec la stack ELK, où nous avions configuré Django et nginx pour transférer eux-mêmes les logs au serveur Logstash, qui se chargeait alors du traitement.
 
 ## Traitement
+Une pipeline de traitement a pour fonction de centraliser l'acquisition des logs, et ensuite de les stocker, souvent par le biais d'un autre service. Il s'agit ici effectivement d'Alloy, dont la fin de chaine de traitement consiste à envoyer le contenu vers notre instance de Loki.
 ### Format
 Lorsqu'un log est émis en `stdout` d'un conteneur puis récupéré par Alloy, nous effectuons un traitement préalable pour uniformiser correctement l'information, et ainsi simplifier sa visualisation. Cela passe premièrement par l'étiquetage, comme expliqué plus tôt. Voici les différents types de labels que nous attribuons : 
 - `job` : présent sur tous les logs, précise la nature globale du message (`docker` pour les logs applicatifs, `docker_health` pour les healthchecks)
