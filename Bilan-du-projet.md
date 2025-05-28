@@ -21,7 +21,7 @@ Nous avons également porté un grand intérêt aux remarques, critiques et pist
 ## Arnaud
 
 ## Justin
-Si je devais mettre quelque chose en avant par rapport à ma participation, je dirais que c'est mon investissement et la quantité de travail fourni (code, infrastructure Docker, conception), sans pour autant en négliger la qualité (cfr insights du repository). Cela m'a pris beaucoup de temps pendant le quadrimestre et m'a permis d'apprendre énormément de concepts qui étaient assez flous avant de les mettre en pratique, et j'espère que ce dépassement pourra être valorisé. Quelques réalisations particulières qui pourraient démarquer mon travail sont la mise en place de l'infrastructure Docker et par la suite du monitoring avec Arnaud, la gestion de plusieurs cycles de déploiement, l'implémentation de plusieurs mesures de sécurité cohérentes.
+Si je devais mettre quelque chose en avant par rapport à ma participation, je dirais que c'est mon investissement et la quantité de travail fourni (code, infrastructure Docker, conception), sans pour autant en négliger la qualité. Cela m'a pris beaucoup de temps pendant le quadrimestre et m'a permis d'apprendre énormément de concepts qui étaient assez flous avant de les mettre en pratique, et j'espère que ce dépassement pourra être valorisé. Quelques réalisations particulières qui pourraient démarquer mon travail sont la mise en place de l'infrastructure Docker et par la suite du monitoring avec Arnaud, la gestion de plusieurs cycles de déploiement, l'implémentation de plusieurs mesures de sécurité cohérentes.
 
 ## Mathéo
 
