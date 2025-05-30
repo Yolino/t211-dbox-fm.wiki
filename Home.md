@@ -8,7 +8,7 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
  Colson Nathan  | NathanColson | [V-2](https://github.com/Yolino/t211-dbox-fm/wiki/2b.-Epic-Us-Backlog) | [Lien US Vidéo](https://youtu.be/BaojbTZdQkA)
  Hertmans Mathéo  | Matheo-hrts | [V1](https://github.com/Yolino/t211-dbox-fm/wiki/2b.-Epic-Us-Backlog) | [Lien](https://youtu.be/EgYzySFnfPU) 
  Stas Justin  | Sleeeee | [V0](https://github.com/Yolino/t211-dbox-fm/wiki/2b.-Epic-Us-Backlog) | [Lien](https://ephec-my.sharepoint.com/:v:/g/personal/he202394_students_ephec_be/EbrToN0w2GdKo9obB75b4ZsBhekEtA4XJqCCUFco8vmhQg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=5EaU5i)
- Vandermeulen Arnaud  | Nineuja | [Lien US] | [Lien US] 
+ Vandermeulen Arnaud  | Nineuja | [U-5](https://github.com/Yolino/t211-dbox-fm/wiki/2b.-Epic-Us-Backlog) | [Lien vidéo](https://ephec-my.sharepoint.com/:v:/g/personal/he202403_students_ephec_be/EblKWtks7MNIrkd6DxIguBABxByqoBhfdN01ZepWqzzl3w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=YocgXa) 
 
 
 ## Description du projet
